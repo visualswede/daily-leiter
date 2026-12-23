@@ -5,6 +5,8 @@
     "weather": [
       "rain"
     ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
     "note": "Rain does half the painting. Focus on the drops and let the street go.",
     "title": "Taxi",
     "year": "1957",
@@ -14,7 +16,14 @@
       "url": "https://www.theartsdesk.com/visual-arts/saul-leiter-photographers-gallery"
     },
     "settings": "90mm\nf/2.8, 1/60",
-    "gear": "Zf, 85mm in DX\nf/2.8, 1/1000, ISO 400"
+    "gear": "Zf, 85mm in DX\nf/2.8, 1/1000, ISO 400",
+    "tags": {
+      "place": "bus",
+      "obstruction": "glass",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "half-cropped"
+    }
   },
   {
     "id": "canopy",
@@ -22,23 +31,34 @@
     "weather": [
       "snow"
     ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
     "note": "Let something get in the way. The strip you have left is the picture.",
     "title": "Canopy",
     "year": "1958",
-    "why": "A dark canopy takes most of the frame. One red taillight is the only color.",
+    "why": "Black canopy takes most of the frame. The whole snowstorm fits in the strip below.",
     "link": {
-      "label": "See it at the Art Institute",
-      "url": "https://www.artic.edu/artworks/189718/canopy"
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=o9u1nmi11e8ctjb7yiu15v205uvmoc"
     },
     "settings": "50mm\nf/2.8, 1/60",
-    "gear": "Zf, 40mm\nf/4, 1/1000, ISO 200"
+    "gear": "Zf, 40mm\nf/4, 1/1000, ISO 200",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "awning",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "silhouette"
+    }
   },
   {
     "id": "foot-on-el",
     "scene": "gray",
     "weather": [
-      "gray"
+      "overcast"
     ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
     "note": "Flat light, quiet color. Photograph the most telling six inches of someone.",
     "title": "Foot on El",
     "year": "1954",
@@ -48,7 +68,14 @@
       "url": "https://independent-photo.com/news/saul-leiter"
     },
     "settings": "50mm\nf/2, 1/30",
-    "gear": "Zf, 40mm\nf/2.8, 1/500, ISO 100"
+    "gear": "Zf, 40mm\nf/2.8, 1/500, ISO 100",
+    "tags": {
+      "place": "bus",
+      "obstruction": "shelf",
+      "light": "overcast",
+      "color": "all warm",
+      "figure": "feet"
+    }
   },
   {
     "id": "through-boards",
@@ -56,6 +83,8 @@
     "weather": [
       "sun"
     ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
     "note": "Hard light, hard edges. Find the gap first, then wait for someone to cross it.",
     "title": "Through Boards",
     "year": "1957",
@@ -65,7 +94,14 @@
       "url": "https://www.nga.gov/artworks/134759-through-boards"
     },
     "settings": "90mm\nf/4, 1/60",
-    "gear": "RB67, 90mm, i-Type\nf/22, 1/400"
+    "gear": "RB67, 90mm, i-Type\nf/22, 1/400",
+    "tags": {
+      "place": "parking ramp",
+      "obstruction": "fence",
+      "light": "noon",
+      "color": "one accent",
+      "figure": "back"
+    }
   },
   {
     "id": "pull",
@@ -73,15 +109,1456 @@
     "weather": [
       "cold"
     ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
     "note": "Stay inside. Your breath on the window is the subject.",
     "title": "Pull",
     "year": "around 1960",
-    "why": "The street seen from indoors, through a window gone white with steam.",
+    "why": "Two people out in the snow, seen through a door. The PULL sign stays right in the shot.",
     "link": {
       "label": "See it at The Brooklyn Rail",
       "url": "https://brooklynrail.org/2024/02/artseen/Saul-Leiter-Centennial/"
     },
     "settings": "50mm\nf/2, 1/30",
-    "gear": "SX-70, indoors\nFocus on the glass"
+    "gear": "SX-70, indoors\nFocus on the glass",
+    "tags": {
+      "place": "cafe",
+      "obstruction": "steam",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "jean-with-cup",
+    "scene": "gray",
+    "weather": [
+      "cold"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "One lamp on in the kitchen, somebody holding a mug. Shoot from the doorway and focus on the hands.",
+    "title": "Jean with Cup",
+    "year": "1948",
+    "why": "Everything goes black except a face, a scarf and two hands around a cup.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=zi23xdiyjzt72alhyzlcook2m0cnvq"
+    },
+    "settings": "50mm\nf/2, 1/30",
+    "gear": "Zf, 40mm\nf/2, 1/125, ISO 1600",
+    "tags": {
+      "place": "kitchen",
+      "obstruction": "door edge",
+      "light": "one lamp",
+      "color": "near-monochrome",
+      "figure": "hands"
+    }
+  },
+  {
+    "id": "red-curtain",
+    "scene": "gray",
+    "weather": [
+      "overcast"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Get the window seat. Focus past the curtain and let it eat the bottom half of the frame.",
+    "title": "Red Curtain",
+    "year": "1956",
+    "why": "Two tiny walkers in a gray street, one of them caught in the gap in the cloth.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=rpxvud64vsn5zdev4cib7vozu4h60e"
+    },
+    "settings": "50mm\nf/2.8, 1/60",
+    "gear": "Zf, 40mm\nf/2.8, 1/500, ISO 100",
+    "tags": {
+      "place": "cafe",
+      "obstruction": "curtain",
+      "light": "backlight",
+      "color": "two-color",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "snow-1970",
+    "scene": "snow",
+    "weather": [
+      "snow"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Find a steamed-up window. Laundromats are good. Stay inside and wait for one bright thing to pull up behind somebody.",
+    "title": "Snow",
+    "year": "1970",
+    "why": "A dark figure, a wet window, one smear of yellow. The yellow does all the work.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=v8ju7w33mbzgpr6r4b2da132z93xhl"
+    },
+    "settings": "50mm\nf/2.8, 1/250",
+    "gear": "Zf, 85mm in DX\nf/2.8, 1/2000, ISO 200",
+    "tags": {
+      "place": "laundromat",
+      "obstruction": "steam",
+      "light": "backlight",
+      "color": "one accent",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "bazaar-april-1962",
+    "scene": "rain",
+    "weather": [
+      "rain"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Stand right behind somebody. Keep their shoulder in the frame, blurry and huge, and focus on whoever walks past.",
+    "title": "Harper's Bazaar",
+    "year": "April 1962",
+    "why": "It's a fashion picture, and a blurred stranger in an orange hat gets a third of it.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=dfgoionn80zjok0jdqzzffcmynjxzz"
+    },
+    "settings": "90mm\nf/2.8, 1/125",
+    "gear": "Zf, 85mm\nf/2, 1/1000, ISO 100",
+    "tags": {
+      "place": "parking ramp",
+      "obstruction": "shoulder",
+      "light": "overcast",
+      "color": "muted pastel",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "from-the-el",
+    "scene": "sun",
+    "weather": [
+      "heat"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Go up one flight and shoot straight down through the railing. Don't move the railing out of the way.",
+    "title": "From the El",
+    "year": "around 1955",
+    "why": "Two black girders slice the sidewalk into strips, and each strip gets its own person.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=6alkbgslocmgshr5ywup5im5gbs1qd"
+    },
+    "settings": "50mm\nf/5.6, 1/250",
+    "gear": "Zf, 85mm in DX\nf/8, 1/1000, ISO 200",
+    "tags": {
+      "place": "stairwell",
+      "obstruction": "fence",
+      "light": "noon",
+      "color": "near-monochrome",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "ferry-barber-shop",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Shoot the barbershop from the sidewalk. Line up the window lettering so it cuts the barber in half.",
+    "title": "Ferry Barber Shop",
+    "year": "1959",
+    "why": "The barber's in there, but you read the window first. Red stripes, painted letters, then him.",
+    "link": {
+      "label": "See it at Feature Shoot",
+      "url": "https://www.featureshoot.com/2017/01/a-treasure-trove-of-photos-from-vancouver-in-the-1950s-and-1960s/"
+    },
+    "settings": "50mm\nf/5.6, 1/100",
+    "gear": "Zf, 40mm\nf/8, 1/500, ISO 100",
+    "tags": {
+      "place": "barbershop",
+      "obstruction": "glass",
+      "light": "noon",
+      "color": "all warm",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "locksmith-sign",
+    "scene": "sun",
+    "weather": [
+      "any"
+    ],
+    "artist": "Ernst Haas",
+    "relation": "kindred",
+    "note": "Hardware store, outside. Stack three signs at three distances until they look like one flat collage.",
+    "title": "Locksmith Sign",
+    "year": "1952",
+    "why": "A giant key, a hardware sign and a white tower, all pressed flat like cut paper.",
+    "link": {
+      "label": "See it at the Haas Estate",
+      "url": "https://ernst-haas.com/site/color-newyork.html"
+    },
+    "settings": "90mm\nf/4, 1/200",
+    "gear": "RB67, 90mm, i-Type\nf/8, 1/400",
+    "tags": {
+      "place": "hardware store",
+      "obstruction": "sign",
+      "light": "overcast",
+      "color": "two-color",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "ostend-1988",
+    "scene": "gray",
+    "weather": [
+      "wind"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Find the snack bar at the rink. Expose for the neon and let everything else go dark. Skip the people.",
+    "title": "Ostend, Belgium",
+    "year": "1988",
+    "why": "Red neon, written backwards, over a cold gray beach. Nobody's coming for ice cream.",
+    "link": {
+      "label": "See it at Magnum",
+      "url": "https://www.magnumphotos.com/arts-culture/art/harry-gruyaert-rivages/"
+    },
+    "settings": "35mm\nf/2.8, 1/60",
+    "gear": "Zf, 26mm\nf/4, 1/250, ISO 800",
+    "tags": {
+      "place": "ice rink",
+      "obstruction": "awning",
+      "light": "neon",
+      "color": "one accent",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "hido-1862",
+    "scene": "cold",
+    "weather": [
+      "fog"
+    ],
+    "artist": "Todd Hido",
+    "relation": "kindred",
+    "note": "Drive out after dark and find one lit window. Stay on the road, use a tripod, and shoot past the bushes.",
+    "title": "#1862",
+    "year": "1996",
+    "why": "One window glows and the curtains are shut. You make up the rest.",
+    "link": {
+      "label": "See it at the Whitney",
+      "url": "https://whitney.org/collection/works/27258"
+    },
+    "settings": "Medium format, tripod\nf/8, about 1 min",
+    "gear": "Zf, 40mm, tripod\nf/5.6, 8 sec, ISO 400",
+    "tags": {
+      "place": "farm road",
+      "obstruction": "plant",
+      "light": "tungsten",
+      "color": "all warm",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "carol",
+    "scene": "cold",
+    "weather": [
+      "cold"
+    ],
+    "artist": "Todd Haynes and Ed Lachman",
+    "relation": "influenced by Leiter",
+    "note": "Next time you stop for gas, shoot whoever's in the car from the back seat. Get the pillar in there.",
+    "title": "Carol",
+    "year": "2015",
+    "why": "A face turned to the car window, half of it lost in the dark. Influenced by Leiter.",
+    "link": {
+      "label": "See it at British Cinematographer",
+      "url": "https://britishcinematographer.co.uk/ed-lachman-asc-carol/"
+    },
+    "settings": "Super 16 film\nf/2.8, 1/48",
+    "gear": "Zf, 40mm\nf/2, 1/125, ISO 1600",
+    "tags": {
+      "place": "gas station",
+      "obstruction": "car pillar",
+      "light": "dusk",
+      "color": "two-color",
+      "figure": "half-cropped"
+    },
+    "source": "https://britishcinematographer.co.uk/ed-lachman-asc-carol/"
+  },
+  {
+    "id": "graffiti-heads",
+    "scene": "gray",
+    "weather": [
+      "overcast"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Find a store window that's been soaped or painted over. Shoot the scribbles and the reflection as one picture.",
+    "title": "Graffiti Heads",
+    "year": "1950",
+    "why": "Three heads drawn on a whitewashed window, with real rooftops floating above them.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=9qwufqt8nhovzo0f92gb4utpyphw93"
+    },
+    "settings": "50mm\nf/4, 1/50",
+    "gear": "RB67, 90mm, i-Type\nf/8, 1/400",
+    "tags": {
+      "place": "hardware store",
+      "obstruction": "glass",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "reflection"
+    }
+  },
+  {
+    "id": "red-coat-snow",
+    "scene": "snow",
+    "weather": [
+      "snow"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Go to the church lot and back way up. Put one bright coat at the edge of all that empty snow.",
+    "title": "Untitled",
+    "year": "undated",
+    "why": "One red coat, tiny, at the edge of a whole yard of snow. Everything else is brick and white.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=556m3m7ui6f038v0skh3eqwpk8xahm"
+    },
+    "settings": "50mm\nf/4, 1/60",
+    "gear": "Zf, 40mm\nf/5.6, 1/500, ISO 100",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "fence",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "cracks",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Stand tight against a door frame so it fills half the shot. Focus on the old paint and let people blur.",
+    "title": "Cracks",
+    "year": "1957",
+    "why": "Half the frame is cracked black paint, dead sharp. The men in hats are only shapes.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=24ev6j3tecct1zf5j6xtvaxbcf6ve1"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "SX-70, up close\nFocus on the paint",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "door edge",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "san-carlo",
+    "scene": "snow",
+    "weather": [
+      "snow"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Big flakes? Stand across from the bus stop and freeze them. The snow in front is what makes it.",
+    "title": "San Carlo Restaurant",
+    "year": "1952",
+    "why": "Green storefront, white umbrella, and flakes so big they read like dabs of paint.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=jincj65po4t5zkowm00d3bh5bcb04z"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "Zf, 85mm\nf/2.8, 1/1000, ISO 200",
+    "tags": {
+      "place": "bus",
+      "obstruction": "sign",
+      "light": "overcast",
+      "color": "muted pastel",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "paris-1959",
+    "scene": "sun",
+    "weather": [
+      "heat"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Get a patio table. Shoot across the cups at somebody's hands, and leave the whole mess in the frame.",
+    "title": "Paris",
+    "year": "1959",
+    "why": "Cups, a seltzer bottle, a hand writing. The writer's face never shows up.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=ypbfitf8b969fgxtrom9zdb61wzn0i"
+    },
+    "settings": "90mm\nf/4, 1/100",
+    "gear": "Zf, 85mm\nf/2.8, 1/2000, ISO 100",
+    "tags": {
+      "place": "cafe",
+      "obstruction": "shelf",
+      "light": "noon",
+      "color": "all warm",
+      "figure": "hands"
+    }
+  },
+  {
+    "id": "behind-trees",
+    "scene": "gray",
+    "weather": [
+      "wind"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Stand back in the trees near sundown. Shoot people through the trunks and let everybody go dark.",
+    "title": "Untitled",
+    "year": "undated",
+    "why": "Two people between black trunks, with a gold tower glowing behind them.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=j2i5m3ejta87t4ffy67jwqi313e5ns"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "Zf, 85mm in DX\nf/2.8, 1/500, ISO 400",
+    "tags": {
+      "place": "farm road",
+      "obstruction": "plant",
+      "light": "dusk",
+      "color": "two-color",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "mirrors",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Take a hand mirror outside the barbershop. Focus on what's in the mirror and let the real street go soft.",
+    "title": "Mirrors",
+    "year": "around 1962",
+    "why": "A shop window full of mirrors, and one man in an orange coat caught in a sliver.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=opytp3znd90q0wbaqu106k7i3if451"
+    },
+    "settings": "50mm\nf/4, 1/60",
+    "gear": "SX-70\nFocus on the reflection",
+    "tags": {
+      "place": "barbershop",
+      "obstruction": "mirror",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "reflection"
+    }
+  },
+  {
+    "id": "near-the-tanager",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Skip the person. Watch their shape in a window and shoot when the hat or hood reads clean.",
+    "title": "Near the Tanager",
+    "year": "1954",
+    "why": "A man in a hat, flat as a paper cutout, against a wall the color of butter.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=6mu3ex9hodumhllmmigudwszrqynti"
+    },
+    "settings": "50mm\nf/5.6, 1/80",
+    "gear": "Zf, 40mm\nf/8, 1/400, ISO 100",
+    "tags": {
+      "place": "gas station",
+      "obstruction": "glass",
+      "light": "noon",
+      "color": "all warm",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "phone-call",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Shoot somebody on the phone through the cafe window. Move until the traffic runs right across them.",
+    "title": "Phone Call",
+    "year": "1957",
+    "why": "He's on the phone, and there's red traffic reflected all over him. He has no idea.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=2bd98pkreh169jbk7lok0c0cxq4r2k"
+    },
+    "settings": "50mm\nf/4, 1/80",
+    "gear": "Zf, 40mm\nf/5.6, 1/400, ISO 200",
+    "tags": {
+      "place": "cafe",
+      "obstruction": "glass",
+      "light": "noon",
+      "color": "all warm",
+      "figure": "reflection"
+    }
+  },
+  {
+    "id": "pipes",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Hold something bright right against the lens. A straw works. Focus past it on whoever's at the sink.",
+    "title": "Pipes",
+    "year": "around 1960",
+    "why": "Blurry orange and blue stripes down the frame. The people are just the backs of their heads.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=b64s8vgcgj08k3dl2u6hhftsq7d7dz"
+    },
+    "settings": "90mm\nf/2.8, 1/50",
+    "gear": "Zf, 85mm\nf/2, 1/125, ISO 1600",
+    "tags": {
+      "place": "kitchen",
+      "obstruction": "shelf",
+      "light": "tungsten",
+      "color": "two-color",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "bus-1954",
+    "scene": "gray",
+    "weather": [
+      "overcast"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Wait for the bus and shoot the side of it. One window, one head, lots of painted metal.",
+    "title": "Bus",
+    "year": "1954",
+    "why": "Mostly orange paint. One dark head in one window, and a gray post cutting off the right side.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=io6m2zaexg0ptv4wxkj04pnj3rf5ms"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "Zf, 85mm in DX\nf/2.8, 1/1000, ISO 200",
+    "tags": {
+      "place": "bus",
+      "obstruction": "sign",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "hanging-butterflies",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Shoot people setting up, not the event. Wait until whatever they're carrying covers a face.",
+    "title": "Hanging Butterflies",
+    "year": "1960s",
+    "why": "Guys on ladders hanging giant butterflies, and one wing lands right on a man's face.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=ivhuao3b6yhcc35dce6s12y3s5ksm4"
+    },
+    "settings": "50mm\nf/4, 1/100",
+    "gear": "Zf, 40mm\nf/4, 1/500, ISO 200",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "sign",
+      "light": "overcast",
+      "color": "muted pastel",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "harlem",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Pick one color. Red's easy at a gas station. Don't shoot until you've got it three times.",
+    "title": "Harlem",
+    "year": "1960",
+    "why": "Red tie, red truck, red BAR sign. The tan jacket is there to calm it down.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=ac1bs5urr3ekp0alekx9uxgz8z5rwz"
+    },
+    "settings": "50mm\nf/5.6, 1/80",
+    "gear": "RB67, 90mm, i-Type\nf/22, 1/400",
+    "tags": {
+      "place": "gas station",
+      "obstruction": "awning",
+      "light": "noon",
+      "color": "one accent",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "bazaar-february-1959",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Open a door until it covers half your frame. Shoot whoever's in the hallway with the half that's left.",
+    "title": "Harper's Bazaar",
+    "year": "February 1959",
+    "why": "Somebody's holding a giant blue-green board in front of a fashion shoot, and it stays in.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=zwzsqjgvrx23pjyqhlacrk2yqqj6qv"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "Zf, 40mm\nf/2, 1/160, ISO 1600",
+    "tags": {
+      "place": "hallway at home",
+      "obstruction": "door edge",
+      "light": "overcast",
+      "color": "muted pastel",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "straw-hat",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Find the brightest parked car on the ramp. Wait for somebody in dark clothes to walk past it.",
+    "title": "Man in Straw Hat",
+    "year": "around 1955",
+    "why": "Black suit, straw hat, yellow and green cab. The cab is just the backdrop.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=r3ehxqttz7p9tpf67jl4w2cvrtvvd5"
+    },
+    "settings": "90mm\nf/4, 1/125",
+    "gear": "Zf, 85mm\nf/5.6, 1/800, ISO 100",
+    "tags": {
+      "place": "parking ramp",
+      "obstruction": "car pillar",
+      "light": "noon",
+      "color": "two-color",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "walk-with-soames",
+    "scene": "rain",
+    "weather": [
+      "rain"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Park in the rain with the wipers off. Focus on the drops and let the headlights smear.",
+    "title": "Walk with Soames",
+    "year": "1958",
+    "why": "Drops on the glass, one red smear, a dark shape going by. That's plenty.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=s70zuln939ofvl6tpyo2qd51mh3cyn"
+    },
+    "settings": "50mm\nf/2, 1/30",
+    "gear": "Zf, 40mm\nf/2, 1/250, ISO 1600",
+    "tags": {
+      "place": "gas station",
+      "obstruction": "glass",
+      "light": "headlights",
+      "color": "two-color",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "walking-1956",
+    "scene": "gray",
+    "weather": [
+      "wind"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Find a scratched-up bus shelter. Focus on the scratches and shoot when feet go by.",
+    "title": "Walking",
+    "year": "1956",
+    "why": "Scraped blue glass up front, and two people hurrying behind it, all blur.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/color?itemId=ntj98jgfrs2usom8bzj6qas675nbtu"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "SX-70\nFocus on the scratches",
+    "tags": {
+      "place": "bus",
+      "obstruction": "glass",
+      "light": "noon",
+      "color": "two-color",
+      "figure": "feet"
+    }
+  },
+  {
+    "id": "hats",
+    "scene": "cold",
+    "weather": [
+      "cold"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Walk by a cafe after dark and shoot in from the sidewalk. Two people leaning in is all you need.",
+    "title": "Hats",
+    "year": "around 1958",
+    "why": "Two hats and a cigarette in a dark window. A bar of glare hides half of one face.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=8dsmjb3raqlwxhi0288jphcp2icuo1"
+    },
+    "settings": "50mm\nf/2, 1/30",
+    "gear": "Zf, 40mm\nf/2, 1/125, ISO 3200",
+    "tags": {
+      "place": "cafe",
+      "obstruction": "glass",
+      "light": "tungsten",
+      "color": "near-monochrome",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "joanna",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Shoot a portrait from behind, by the front door. Focus on the hair and don't ask them to turn around.",
+    "title": "Joanna",
+    "year": "around 1947",
+    "why": "The back of a head and one white ribbon. It still feels like a portrait.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=1lraizolziumruo52meq6xs4ibo3c9"
+    },
+    "settings": "50mm\nf/2.8, 1/125",
+    "gear": "RB67, 90mm, i-Type\nf/3.8, 1/60",
+    "tags": {
+      "place": "hallway at home",
+      "obstruction": "door edge",
+      "light": "backlight",
+      "color": "near-monochrome",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "shoeshine-man",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Set the camera on the barbershop floor. Shoot shoes and socks, and stop there.",
+    "title": "Shoes of the Shoeshine Man",
+    "year": "around 1950",
+    "why": "Beat-up leather and a loud patterned sock. You never see the guy and you like him.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=46dctck3nj7wc0mt95jshvkuf2p7x2"
+    },
+    "settings": "50mm\nf/2, 1/60",
+    "gear": "Zf, 40mm\nf/2, 1/250, ISO 800",
+    "tags": {
+      "place": "barbershop",
+      "obstruction": "shelf",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "feet"
+    }
+  },
+  {
+    "id": "perry-street-cat",
+    "scene": "sun",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Frame up an empty sidewalk and hold still for ten minutes. Shoot the first odd thing that runs through.",
+    "title": "Perry Street Cat",
+    "year": "around 1949",
+    "why": "A quiet street, and a cat mid-leap, almost out of the bottom of the picture.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=a47vjr45ipndgpwz5uiv9ecwrebh8l"
+    },
+    "settings": "50mm\nf/5.6, 1/250",
+    "gear": "Zf, 40mm\nf/5.6, 1/1000, ISO 200",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "car pillar",
+      "light": "noon",
+      "color": "near-monochrome",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "flower-man",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Take a self-portrait in the laundromat window. Let whatever's behind the glass win.",
+    "title": "Self-Portrait with Flower Man",
+    "year": "1972",
+    "why": "Leiter's in there somewhere, tangled up with a hat, a dark coat and a coffee cup.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=s5lttumdhndp77kx1hjec3z1w9i32u"
+    },
+    "settings": "50mm\nf/2.8, 1/60",
+    "gear": "RB67, 90mm, i-Type\nf/3.8, 1/125",
+    "tags": {
+      "place": "laundromat",
+      "obstruction": "glass",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "reflection"
+    }
+  },
+  {
+    "id": "rain-from-above",
+    "scene": "rain",
+    "weather": [
+      "rain"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Get up a level on the ramp and shoot down toward the light. Wait for one umbrella.",
+    "title": "Rain",
+    "year": "1950s",
+    "why": "The wet sidewalk goes white, everything else goes black, and one little umbrella crosses it.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=m9b3b6x6df15wxdnjen37cig93x17w"
+    },
+    "settings": "50mm\nf/4, 1/125",
+    "gear": "Zf, 85mm in DX\nf/4, 1/1000, ISO 400",
+    "tags": {
+      "place": "parking ramp",
+      "obstruction": "fence",
+      "light": "backlight",
+      "color": "near-monochrome",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "tante-esther",
+    "scene": "cold",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "After dinner, leave the table alone. Shoot down the length of it at whoever's still sitting there.",
+    "title": "Deborah at Tante Esther's",
+    "year": "1947",
+    "why": "The table takes up half the picture, and a cup covers half her face.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/black-and-white?itemId=a75z08upkgptmjhqufqlngxfs0ssnc"
+    },
+    "settings": "35mm\nf/2.8, 1/30",
+    "gear": "SX-70, near a lamp\nHold very still",
+    "tags": {
+      "place": "kitchen",
+      "obstruction": "shelf",
+      "light": "one lamp",
+      "color": "near-monochrome",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "sketchbook",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Saul Leiter",
+    "relation": "leiter",
+    "note": "Open a photo you almost deleted and squint. If the color blocks hold up, crop it down to just those.",
+    "title": "Painted sketchbook",
+    "year": "undated",
+    "why": "Loose stains on the left page, hot orange and yellow on the right. No subject, and you don't miss it.",
+    "link": {
+      "label": "See it at the Leiter Foundation",
+      "url": "https://www.saulleiterfoundation.org/paintings?itemId=ff4itbgkbykkhzr92shkqx5l5e6yqv"
+    },
+    "settings": "Paint on paper\nNo camera",
+    "gear": "Any camera\nLast month's photos",
+    "tags": {
+      "place": "hallway at home",
+      "obstruction": "shelf",
+      "light": "one lamp",
+      "color": "all warm",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "orange-cabs",
+    "scene": "gray",
+    "weather": [
+      "fog"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Foggy out? Find a row of parked cars and shoot straight down the line until it disappears.",
+    "title": "Orange Cabs",
+    "year": "1968",
+    "why": "Orange cabs lined up into the haze. All that gray makes the orange louder.",
+    "link": {
+      "label": "See it at Equinox Gallery",
+      "url": "https://www.equinoxgallery.com/exhibitions/fred-herzoga-color-legacy/"
+    },
+    "settings": "50mm\nf/2.8, 1/60",
+    "gear": "Zf, 85mm\nf/4, 1/500, ISO 200",
+    "tags": {
+      "place": "parking ramp",
+      "obstruction": "car pillar",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "parking-lot-1969",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Shoot the church lot for the paint on the ground. Arrows, lines, numbers. Skip the cars.",
+    "title": "Parking Lot",
+    "year": "1969",
+    "why": "Big white arrows pointing both ways across a whole lot of empty asphalt.",
+    "link": {
+      "label": "See it at Equinox Gallery",
+      "url": "https://www.equinoxgallery.com/exhibitions/fred-herzoga-color-legacy/"
+    },
+    "settings": "35mm\nf/5.6, 1/200",
+    "gear": "Zf, 26mm\nf/8, 1/400, ISO 100",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "sign",
+      "light": "noon",
+      "color": "two-color",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "red-door-car",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Shoot one big painted door straight on. Let a parked car poke into the corner and leave it there.",
+    "title": "Red Door with Car",
+    "year": "1978",
+    "why": "A huge red door, and a pale blue car barging in from the right.",
+    "link": {
+      "label": "See it at Equinox Gallery",
+      "url": "https://www.equinoxgallery.com/exhibitions/fred-herzoga-color-legacy/"
+    },
+    "settings": "50mm\nf/8, 1/250",
+    "gear": "RB67, 90mm, i-Type\nf/22, 1/400",
+    "tags": {
+      "place": "gas station",
+      "obstruction": "car pillar",
+      "light": "noon",
+      "color": "one accent",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "green-balloon",
+    "scene": "cold",
+    "weather": [
+      "cold"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Back up until the grain elevator's huge and the person's tiny. Give them one bright thing to hold.",
+    "title": "Green Balloon",
+    "year": "1975",
+    "why": "A big worn-out building, snow on the ground, and one small green balloon.",
+    "link": {
+      "label": "See it at Equinox Gallery",
+      "url": "https://www.equinoxgallery.com/exhibitions/fred-herzoga-color-legacy/"
+    },
+    "settings": "50mm\nf/5.6, 1/125",
+    "gear": "Zf, 40mm\nf/5.6, 1/500, ISO 100",
+    "tags": {
+      "place": "grain elevator",
+      "obstruction": "sign",
+      "light": "overcast",
+      "color": "one accent",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "coin-city",
+    "scene": "cold",
+    "weather": [
+      "any"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Point at the sign outside the rink, then go darker until the letters stop blowing out. That's the exposure.",
+    "title": "Coin City",
+    "year": "1957",
+    "why": "An arcade sign, all lit up, and the night around it just drops out.",
+    "link": {
+      "label": "See it at Equinox Gallery",
+      "url": "https://www.equinoxgallery.com/exhibitions/fred-herzoga-color-legacy/"
+    },
+    "settings": "50mm\nf/2, 1/15",
+    "gear": "Zf, 40mm\nf/2.8, 1/250, ISO 1600",
+    "tags": {
+      "place": "ice rink",
+      "obstruction": "sign",
+      "light": "neon",
+      "color": "all warm",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "barbados",
+    "scene": "sun",
+    "weather": [
+      "heat"
+    ],
+    "artist": "Fred Herzog",
+    "relation": "kindred",
+    "note": "Stand behind somebody in a great hat. Focus on the hat and let the crowd turn to mush.",
+    "title": "Barbados",
+    "year": "1967",
+    "why": "A hat covered in flowers, seen from behind, in a crowd that's all blur.",
+    "link": {
+      "label": "See it at Equinox Gallery",
+      "url": "https://www.equinoxgallery.com/exhibitions/fred-herzoga-color-legacy/"
+    },
+    "settings": "90mm\nf/2.8, 1/250",
+    "gear": "Zf, 85mm\nf/2.8, 1/3200, ISO 100",
+    "tags": {
+      "place": "church lot",
+      "obstruction": "shoulder",
+      "light": "noon",
+      "color": "muted pastel",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "hido-2632",
+    "scene": "snow",
+    "weather": [
+      "snow"
+    ],
+    "artist": "Todd Hido",
+    "relation": "kindred",
+    "note": "Go out after dark once the snow stops. Find a streetlight and shoot the tire tracks under it.",
+    "title": "#2632",
+    "year": "2000",
+    "why": "Nobody out. Just tire tracks, power lines and yellow light on the snow.",
+    "link": {
+      "label": "See it at the Whitney",
+      "url": "https://whitney.org/collection/works/27257"
+    },
+    "settings": "Medium format, tripod\nf/8, about 30 sec",
+    "gear": "Zf, 26mm, tripod\nf/5.6, 2 sec, ISO 400",
+    "tags": {
+      "place": "farm road",
+      "obstruction": "fence",
+      "light": "tungsten",
+      "color": "all warm",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "hido-2663",
+    "scene": "cold",
+    "weather": [
+      "cold"
+    ],
+    "artist": "Todd Hido",
+    "relation": "kindred",
+    "note": "Pull over on a farm road and shoot through the dirty windshield. Keep the dash in the frame.",
+    "title": "#2663",
+    "year": "2001",
+    "why": "A road, a billboard, a smeared windshield. You're in the car too.",
+    "link": {
+      "label": "See it at the Whitney",
+      "url": "https://whitney.org/collection/works/27261"
+    },
+    "settings": "Medium format, handheld\nf/4, 1/60",
+    "gear": "Zf, 26mm\nf/4, 1/250, ISO 400",
+    "tags": {
+      "place": "farm road",
+      "obstruction": "glass",
+      "light": "backlight",
+      "color": "all warm",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "hido-1922-c",
+    "scene": "gray",
+    "weather": [
+      "overcast"
+    ],
+    "artist": "Todd Hido",
+    "relation": "kindred",
+    "note": "Shoot the emptiest corner of your house. No lamps, just what comes through the curtains.",
+    "title": "#1922-C",
+    "year": "1997",
+    "why": "Green walls, two bright curtains, nothing else. It feels like somebody just moved out.",
+    "link": {
+      "label": "See it at the Whitney",
+      "url": "https://whitney.org/collection/works/27260"
+    },
+    "settings": "Medium format, tripod\nf/8, 1 sec",
+    "gear": "RB67, 90mm, tripod, i-Type\nf/8, 1/8",
+    "tags": {
+      "place": "hallway at home",
+      "obstruction": "curtain",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "hido-3225",
+    "scene": "gray",
+    "weather": [
+      "wind"
+    ],
+    "artist": "Todd Hido",
+    "relation": "kindred",
+    "note": "Drive out past the grain elevator and find a couple of bare trees. Give the sky most of the frame.",
+    "title": "#3225",
+    "year": "2003",
+    "why": "Bare trees, a strip of brown field, and a whole lot of blank sky.",
+    "link": {
+      "label": "See it at the Whitney",
+      "url": "https://whitney.org/collection/works/27262"
+    },
+    "settings": "Medium format\nf/5.6, 1/60",
+    "gear": "SX-70\nSet it one notch lighter",
+    "tags": {
+      "place": "grain elevator",
+      "obstruction": "plant",
+      "light": "overcast",
+      "color": "muted pastel",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "reflection-42nd-street",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Ernst Haas",
+    "relation": "kindred",
+    "note": "Find a hardware store window with something odd in it. Shoot so the traffic drives through the display.",
+    "title": "Reflection, 42nd Street",
+    "year": "1952",
+    "why": "A bird in a window display, with New York traffic driving right past it.",
+    "link": {
+      "label": "See it at the Haas Estate",
+      "url": "https://ernst-haas.com/site/color-newyork.html"
+    },
+    "settings": "50mm\nf/4, 1/60",
+    "gear": "Zf, 40mm\nf/5.6, 1/400, ISO 200",
+    "tags": {
+      "place": "hardware store",
+      "obstruction": "glass",
+      "light": "noon",
+      "color": "two-color",
+      "figure": "reflection"
+    }
+  },
+  {
+    "id": "rooftop-lovers",
+    "scene": "sun",
+    "weather": [
+      "heat"
+    ],
+    "artist": "Ernst Haas",
+    "relation": "kindred",
+    "note": "Top of the ramp, last light. Put the sun behind somebody and expose for the sky so they go black.",
+    "title": "Rooftop Lovers",
+    "year": "1952",
+    "why": "Two people on a roof, black against an orange sky, with a flock of birds up top.",
+    "link": {
+      "label": "See it at the Haas Estate",
+      "url": "https://ernst-haas.com/site/color-newyork.html"
+    },
+    "settings": "90mm\nf/4, 1/125",
+    "gear": "Zf, 85mm in DX\nf/5.6, 1/1000, ISO 100",
+    "tags": {
+      "place": "parking ramp",
+      "obstruction": "fence",
+      "light": "dusk",
+      "color": "all warm",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "revolving-door",
+    "scene": "gray",
+    "weather": [
+      "any"
+    ],
+    "artist": "Ernst Haas",
+    "relation": "kindred",
+    "note": "Shoot the reflection in a glass stairwell door while it swings. Take ten, because nine won't work.",
+    "title": "Reflection, Revolving Door",
+    "year": "1975",
+    "why": "Skyscrapers folded up inside a glass door like paper.",
+    "link": {
+      "label": "See it at the Haas Estate",
+      "url": "https://ernst-haas.com/site/color-newyork.html"
+    },
+    "settings": "35mm\nf/5.6, 1/250",
+    "gear": "Zf, 26mm\nf/4, 1/500, ISO 400",
+    "tags": {
+      "place": "stairwell",
+      "obstruction": "door edge",
+      "light": "backlight",
+      "color": "near-monochrome",
+      "figure": "reflection"
+    }
+  },
+  {
+    "id": "launderette",
+    "scene": "rain",
+    "weather": [
+      "rain"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Shoot the laundromat from across the street after dark. Let the window light the wet pavement for you.",
+    "title": "Launderette, Antwerp",
+    "year": "1988",
+    "why": "A green glowing box on a black street, with one person inside waiting it out.",
+    "link": {
+      "label": "See it at Magnum",
+      "url": "https://www.magnumphotos.com/arts-culture/art/made-in-belgium/"
+    },
+    "settings": "35mm\nf/2.8, 1/30",
+    "gear": "Zf, 40mm\nf/2.8, 1/125, ISO 1600",
+    "tags": {
+      "place": "laundromat",
+      "obstruction": "glass",
+      "light": "neon",
+      "color": "one accent",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "rue-royale",
+    "scene": "sun",
+    "weather": [
+      "cold"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Put the bus stop pole right down the middle. Make a different picture on each side of it.",
+    "title": "Rue Royale, Brussels",
+    "year": "1981",
+    "why": "Fuzzy coat on the left, motorcycle on the right, striped pole in between.",
+    "link": {
+      "label": "See it at Aperture",
+      "url": "https://aperture.org/editorial/harry-gruyaert-street-photography/"
+    },
+    "settings": "50mm\nf/5.6, 1/250",
+    "gear": "Zf, 40mm\nf/8, 1/400, ISO 100",
+    "tags": {
+      "place": "bus",
+      "obstruction": "sign",
+      "light": "noon",
+      "color": "two-color",
+      "figure": "back"
+    }
+  },
+  {
+    "id": "place-de-la-bourse",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Get to the cafe for the last hour of sun and sit facing it. Let the faces go dark.",
+    "title": "Place de la Bourse, Brussels",
+    "year": "1981",
+    "why": "Two people at a cafe table with the sun coming straight at you.",
+    "link": {
+      "label": "See it at Aperture",
+      "url": "https://aperture.org/editorial/harry-gruyaert-street-photography/"
+    },
+    "settings": "50mm\nf/4, 1/125",
+    "gear": "Zf, 40mm\nf/4, 1/1000, ISO 100",
+    "tags": {
+      "place": "cafe",
+      "obstruction": "glass",
+      "light": "backlight",
+      "color": "all warm",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "malo-les-bains",
+    "scene": "gray",
+    "weather": [
+      "fog"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Fog's a free backdrop. Put one person far out near the edge and leave the middle empty.",
+    "title": "Malo-les-Bains, France",
+    "year": "1984",
+    "why": "Gray beach, gray sky, clumps of seaweed, and one person bent over on the right.",
+    "link": {
+      "label": "See it at Magnum",
+      "url": "https://www.magnumphotos.com/arts-culture/art/harry-gruyaert-rivages/"
+    },
+    "settings": "50mm\nf/4, 1/125",
+    "gear": "RB67, 90mm, i-Type\nf/8, 1/400",
+    "tags": {
+      "place": "farm road",
+      "obstruction": "plant",
+      "light": "overcast",
+      "color": "near-monochrome",
+      "figure": "silhouette"
+    }
+  },
+  {
+    "id": "near-wavre",
+    "scene": "gray",
+    "weather": [
+      "overcast"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Shoot the whole gas station at dusk. Pumps, parked cars, all of it. Don't wait for anything to happen.",
+    "title": "Near Wavre, Belgium",
+    "year": "1981",
+    "why": "Yellow pumps, orange doors, two parked cars. Nothing's going on and it looks great.",
+    "link": {
+      "label": "See it at Magnum",
+      "url": "https://www.magnumphotos.com/arts-culture/art/made-in-belgium/"
+    },
+    "settings": "35mm\nf/4, 1/60",
+    "gear": "Zf, 26mm\nf/4, 1/125, ISO 400",
+    "tags": {
+      "place": "gas station",
+      "obstruction": "car pillar",
+      "light": "dusk",
+      "color": "two-color",
+      "figure": "none"
+    }
+  },
+  {
+    "id": "trans-europe-express",
+    "scene": "rain",
+    "weather": [
+      "any"
+    ],
+    "artist": "Harry Gruyaert",
+    "relation": "kindred",
+    "note": "Ride the bus with the camera in your lap. Shoot the seats and windows. If an arm gets in, good.",
+    "title": "Trans-Europe-Express, Belgium",
+    "year": "1981",
+    "why": "Red table, red curtains, and somebody in plaid with their head down, out cold.",
+    "link": {
+      "label": "See it at Magnum",
+      "url": "https://www.magnumphotos.com/arts-culture/art/made-in-belgium/"
+    },
+    "settings": "35mm\nf/2.8, 1/60",
+    "gear": "Zf, 26mm\nf/2.8, 1/125, ISO 1600",
+    "tags": {
+      "place": "bus",
+      "obstruction": "curtain",
+      "light": "tungsten",
+      "color": "one accent",
+      "figure": "half-cropped"
+    }
+  },
+  {
+    "id": "mildred-pierce",
+    "scene": "rain",
+    "weather": [
+      "any"
+    ],
+    "artist": "Todd Haynes and Ed Lachman",
+    "relation": "influenced by Leiter",
+    "note": "Don't clean the window. Put somebody on the stairwell side of it and focus on the grime.",
+    "title": "Mildred Pierce",
+    "year": "2011",
+    "why": "Lachman let the windows and cars stay dirty. Influenced by Leiter.",
+    "link": {
+      "label": "See it at British Cinematographer",
+      "url": "https://britishcinematographer.co.uk/ed-lachman-asc-hbo-mini-series-mildred-pierce/"
+    },
+    "settings": "Super 16 film\nf/2.8, 1/48",
+    "gear": "Zf, 40mm\nf/2, 1/250, ISO 800",
+    "tags": {
+      "place": "stairwell",
+      "obstruction": "glass",
+      "light": "overcast",
+      "color": "muted pastel",
+      "figure": "half-cropped"
+    },
+    "source": "https://britishcinematographer.co.uk/ed-lachman-asc-carol/"
   }
 ]

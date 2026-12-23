@@ -1,8 +1,10 @@
 /* Daily Leiter: chooses one entry a day and fills in the page. Weather data: Open-Meteo.com (CC BY 4.0). */
 const KEY = 'daily-leiter';
-const FEED = 'https://api.open-meteo.com/v1/forecast?latitude=45.2333&longitude=-93.2913&current=temperature_2m,weather_code&temperature_unit=fahrenheit';
+const FEED = 'https://api.open-meteo.com/v1/forecast?latitude=45.2333&longitude=-93.2913&current=temperature_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph';
 const MATCH = 3;            // odds for an entry that suits the weather; every other entry gets 1
 const COLD = 10;            // °F and below also counts as "cold"
+const HEAT = 85;            // °F and above also counts as "heat"
+const WIND = 20;            // mph and above also counts as "wind"
 const WAIT = 3000;          // ms to wait for the weather
 const STALE = 15 * 60000;   // ms before the weather line is refreshed
 
@@ -13,19 +15,24 @@ function dayKey(now) {
   return new Date(Date.UTC(p.year, p.month - 1, p.day - (p.hour < 6 ? 1 : 0))).toISOString().slice(0, 10);
 }
 
-/* WMO weather code to the words on the line and the kinds an entry can match. */
-function readWeather(temp, code) {
+/* WMO weather code to the words on the line and the kinds an entry can match.
+   An entry marked "any" suits no weather in particular, so it always keeps even odds. */
+function readWeather(temp, code, wind) {
   const [words, kind] =
     code <= 1 ? ['and clear', 'sun'] :
     code === 2 ? ['and partly cloudy', 'sun'] :
-    code === 3 ? ['and overcast', 'gray'] :
-    code <= 48 ? ['and foggy', 'gray'] :
+    code === 3 ? ['and overcast', 'overcast'] :
+    code <= 48 ? ['and foggy', 'fog'] :
     [56, 57, 66, 67].includes(code) ? ['with freezing rain', 'rain'] :
     code <= 55 ? ['and drizzling', 'rain'] :
     code <= 65 || (code >= 80 && code <= 82) ? ['and raining', 'rain'] :
     code <= 86 ? ['and snowing', 'snow'] :
     ['and storming', 'rain'];
-  return { line: `${Math.round(temp)}° ${words} in Andover`, kinds: temp <= COLD ? [kind, 'cold'] : [kind] };
+  const kinds = [kind];
+  if (temp <= COLD) kinds.push('cold');
+  if (temp >= HEAT) kinds.push('heat');
+  if (wind >= WIND) kinds.push('wind');
+  return { line: `${Math.round(temp)}° ${words} in Andover`, kinds };
 }
 
 /* Today's state. A pick already made for today is returned untouched. */
@@ -59,7 +66,7 @@ function start() {
     try {
       const r = await fetch(FEED, { signal: AbortSignal.timeout(WAIT) });
       const c = r.ok && (await r.json()).current;
-      if (c && Number.isFinite(c.temperature_2m) && Number.isFinite(c.weather_code)) w = readWeather(c.temperature_2m, c.weather_code);
+      if (c && Number.isFinite(c.temperature_2m) && Number.isFinite(c.weather_code)) w = readWeather(c.temperature_2m, c.weather_code, c.wind_speed_10m);
     } catch {}
     $('wx').textContent = w ? w.line : '';
     $('wx').hidden = !w;
@@ -70,7 +77,7 @@ function start() {
     if (shown === e.id) return;
     shown = e.id;
     $('n').textContent = e.note;
-    $('t').textContent = `${e.title}, ${e.year}`;
+    $('t').textContent = `${e.artist && e.artist !== 'Saul Leiter' ? `${e.artist}: ` : ''}${e.title}, ${e.year}`;
     $('w').textContent = e.why;
     $('l').textContent = e.link.label;
     $('l').href = e.link.url;

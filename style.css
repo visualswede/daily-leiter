@@ -13,7 +13,7 @@ h1,h2,b{font-family:Besley,Rockwell,Georgia,serif;font-weight:700}h1{font-size:3
 h2{font-size:19px;margin:0 0 3px}p{margin:0}a{color:inherit;font-weight:700;text-underline-offset:3px;display:inline-block;padding:5px 0}
 #g{display:grid;grid-template-columns:140px 1fr;border-top:1.5px solid;padding-top:12px}#g b{display:block;white-space:pre-line;font-size:16px;line-height:1.35}
 /* short screens: the window gives way first, then the headline */
-@media(max-height:700px){#c{gap:12px;padding-bottom:max(22px,calc(env(safe-area-inset-bottom) + 8px))}}
-@media(max-height:600px){h1{font-size:28px}#c{gap:10px;padding-bottom:max(16px,calc(env(safe-area-inset-bottom) + 6px))}}
+@media(max-height:700px){#c{gap:12px;margin-top:140px;padding-bottom:max(22px,calc(env(safe-area-inset-bottom) + 8px))}}
+@media(max-height:600px){h1{font-size:28px}#c{gap:10px;margin-top:128px;padding-bottom:max(16px,calc(env(safe-area-inset-bottom) + 6px))}}
 /* anything wider than a phone gets the study's phone-sized pane */
 @media(min-width:500px){#s{min-height:852px;width:393px;margin:24px 0}}
