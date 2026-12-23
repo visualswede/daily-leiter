@@ -1,0 +1,87 @@
+[
+  {
+    "id": "taxi",
+    "scene": "rain",
+    "weather": [
+      "rain"
+    ],
+    "note": "Rain does half the painting. Focus on the drops and let the street go.",
+    "title": "Taxi",
+    "year": "1957",
+    "why": "A passenger glimpsed through a cab window. A frame inside a frame.",
+    "link": {
+      "label": "See it at The Arts Desk",
+      "url": "https://www.theartsdesk.com/visual-arts/saul-leiter-photographers-gallery"
+    },
+    "settings": "90mm\nf/2.8, 1/60",
+    "gear": "Zf, 85mm in DX\nf/2.8, 1/1000, ISO 400"
+  },
+  {
+    "id": "canopy",
+    "scene": "snow",
+    "weather": [
+      "snow"
+    ],
+    "note": "Let something get in the way. The strip you have left is the picture.",
+    "title": "Canopy",
+    "year": "1958",
+    "why": "A dark canopy takes most of the frame. One red taillight is the only color.",
+    "link": {
+      "label": "See it at the Art Institute",
+      "url": "https://www.artic.edu/artworks/189718/canopy"
+    },
+    "settings": "50mm\nf/2.8, 1/60",
+    "gear": "Zf, 40mm\nf/4, 1/1000, ISO 200"
+  },
+  {
+    "id": "foot-on-el",
+    "scene": "gray",
+    "weather": [
+      "gray"
+    ],
+    "note": "Flat light, quiet color. Photograph the most telling six inches of someone.",
+    "title": "Foot on El",
+    "year": "1954",
+    "why": "One foot up on a train seat. No face, and you still get the person.",
+    "link": {
+      "label": "See it at The Independent Photographer",
+      "url": "https://independent-photo.com/news/saul-leiter"
+    },
+    "settings": "50mm\nf/2, 1/30",
+    "gear": "Zf, 40mm\nf/2.8, 1/500, ISO 100"
+  },
+  {
+    "id": "through-boards",
+    "scene": "sun",
+    "weather": [
+      "sun"
+    ],
+    "note": "Hard light, hard edges. Find the gap first, then wait for someone to cross it.",
+    "title": "Through Boards",
+    "year": "1957",
+    "why": "A thin strip of street between two dark slabs. It reads as a painting first.",
+    "link": {
+      "label": "See it at the National Gallery",
+      "url": "https://www.nga.gov/artworks/134759-through-boards"
+    },
+    "settings": "90mm\nf/4, 1/60",
+    "gear": "RB67, 90mm, i-Type\nf/22, 1/400"
+  },
+  {
+    "id": "pull",
+    "scene": "cold",
+    "weather": [
+      "cold"
+    ],
+    "note": "Stay inside. Your breath on the window is the subject.",
+    "title": "Pull",
+    "year": "around 1960",
+    "why": "The street seen from indoors, through a window gone white with steam.",
+    "link": {
+      "label": "See it at The Brooklyn Rail",
+      "url": "https://brooklynrail.org/2024/02/artseen/Saul-Leiter-Centennial/"
+    },
+    "settings": "50mm\nf/2, 1/30",
+    "gear": "SX-70, indoors\nFocus on the glass"
+  }
+]

@@ -1,0 +1,19 @@
+@font-face{font-family:Besley;font-weight:700;font-display:swap;src:url(fonts/besley-700.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500 700;font-display:swap;src:url(fonts/instrument-sans.woff2) format("woff2")}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#15191b;color:#eef0ef;font:500 15px/1.35 "Instrument Sans",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center}
+:focus-visible{outline:3px solid #e2532a;outline-offset:2px}
+#s{position:relative;width:100%;max-width:430px;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+/* the top margin keeps a strip of window on the shortest screens */
+#c{position:relative;margin-top:150px;padding:0 22px max(40px,calc(env(safe-area-inset-bottom) + 14px));display:grid;gap:15px;pointer-events:none}#c a{pointer-events:auto}
+#wx{position:absolute;left:22px;top:max(26px,calc(env(safe-area-inset-top) + 10px));font-weight:700;font-size:16px;margin:0;pointer-events:none}
+h1,h2,b{font-family:Besley,Rockwell,Georgia,serif;font-weight:700}h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+h2{font-size:19px;margin:0 0 3px}p{margin:0}a{color:inherit;font-weight:700;text-underline-offset:3px;display:inline-block;padding:5px 0}
+#g{display:grid;grid-template-columns:140px 1fr;border-top:1.5px solid;padding-top:12px}#g b{display:block;white-space:pre-line;font-size:16px;line-height:1.35}
+/* short screens: the window gives way first, then the headline */
+@media(max-height:700px){#c{gap:12px;padding-bottom:max(22px,calc(env(safe-area-inset-bottom) + 8px))}}
+@media(max-height:600px){h1{font-size:28px}#c{gap:10px;padding-bottom:max(16px,calc(env(safe-area-inset-bottom) + 6px))}}
+/* anything wider than a phone gets the study's phone-sized pane */
+@media(min-width:500px){#s{min-height:852px;width:393px;margin:24px 0}}
